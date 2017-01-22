@@ -119,14 +119,14 @@ The translations of the project partners are displayed on the [About ERA page](h
 
 ### Resistance Movements
 
-![Resistance Movements Screenshot](../imag/CultureLabs-eG/era-translations/wiki/resistance-movements.png)
+![Resistance Movements Screenshot](/CultureLabs-eG/era-translations/wiki/images/resistance-movements.png)
 
 A brief historical overview and description of the resistance movements in Austria, France, Germany, Italy, Poland and Slovenia, for instance the [English translation of the french resistance movement](https://github.com/CultureLabs-eG/era-translations/blob/master/pages/resistance/france.en.html.markdown.erb).
 
 
 ### About ERA
 
-![About ERA Screenshot](../images/about-wh/CultureLabs-eG/era-translations/wiki/is-era.png)
+![About ERA Screenshot](/CultureLabs-eG/era-translations/wiki/about-what-is-era.png)
 
 The About ERA page describes the concept of ERA and all the partners who have been involved in the project.
 
