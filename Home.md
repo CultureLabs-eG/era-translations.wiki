@@ -1,5 +1,7 @@
 # Welcome to the era-translations wiki!
 
+
+
 ## Overview of ERA languages
 
 In the context of ERA translations we distinguish between ›interview languages‹ and ›translations‹.
@@ -49,7 +51,7 @@ Slovenian | no | partially | partially | no | partially | partially | ✅ | no |
 ✅ means that the translation is complete - but still might be improvable
 
 
-**Partially** means, that in additon to the English translation also the translation into the interview language is available. For example for the Italian resistance fighter Fernando Cavazzini the biography, quotes and image descriptions are already translated into Italian.
+**Partially** means, that in addition to the English translation also the translation into the interview language is available. For example for the Italian resistance fighter Fernando Cavazzini the biography, quotes and image descriptions are already translated into Italian.
 
 **no** simply means it is not available yet. This is where we need your help!
 
@@ -65,13 +67,13 @@ Here you can find an example of the [English translation of the ERA interface](h
 
 ![Biography Screenshot](/CultureLabs-eG/era-translations/wiki/images/biography.png)
 
-The short biography of the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/shortbio.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/shortbio.yml) where the biographies of the German speaking people is already in place.
+The short biography of the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/shortbio.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/shortbio.yml) (where the biographies of the German speaking people is already in place).
 
 ### Quotes
 
 ![Quotes Screenshot](/CultureLabs-eG/era-translations/wiki/images/quotes.png)
 
-The list of quotes of each interviewed witness, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/quotes.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/quotes.yml) where the quotes of the German speaking people are already in place.
+The list of quotes of each interviewed witness, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/quotes.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/quotes.yml) (where the quotes of the German speaking people are already in place).
 
 
 ### Subtitles
@@ -90,20 +92,20 @@ See [Guidlines for subtitle translations](Guidelines#yaml-file-translations) for
 
 ![Transcription Screenshot](/CultureLabs-eG/era-translations/wiki/images/transcription.png)
 
-The transcription will be automatically generated from the subtitle translations by simply concatenating the texts. In other words, there is nothing to actually translate.
+The transcription will be **automatically generated** from the subtitle translations by simply concatenating the texts. In other words, there is nothing to actually translate.
 
-**Important hint:** If you want to work on the „translation“ of the subtitles in the interview language, please have a look at the existing, but badly formatted, PDF-download version of the transcription on the English version of the ERA website. An example: If you want to translate *Erwin Schulz’s* subtitles into German, than please have a look at [PDF transcription](http://www.resistance-archive.org/downloads/transcripts/erwin-schulz-de.pdf), because this might safe you a lot of time.
+**Important hint:** If you want to work on the „translation“ of the subtitles in the [interview language](#interview-languages), please have a look at the existing, but badly formatted, PDF-download version of the transcription on the English version of the ERA website. An example: If you want to translate *Erwin Schulz’s* subtitles into German, than please have a look at [PDF transcription](http://www.resistance-archive.org/downloads/transcripts/erwin-schulz-de.pdf), because this might safe you a lot of time.
 
 ### Images
 
 ![Image gallery Screenshot](/CultureLabs-eG/era-translations/wiki/images/images.png)
 
-The titles and description of the additional image material from the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/images.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/images.yml) where the titles and descriptions of the German speaking people are already in place.
+The titles and description of the additional image material from the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/images.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/images.yml) (where the titles and descriptions of the German speaking people are already in place).
 
 
 ### Countries
 
-The country translations are already in place. They have been taken from  [i18n-country-translations project](https://github.com/onomojo/i18n-country-translations)
+The country translations are already complete, as they have been taken from  [i18n-country-translations project](https://github.com/onomojo/i18n-country-translations).
 
 There is most likely no need to change anything.
 
@@ -126,7 +128,7 @@ A brief historical overview and description of the resistance movements in Austr
 
 ### About ERA
 
-![About ERA Screenshot](/CultureLabs-eG/era-translations/wiki/about-what-is-era.png)
+![About ERA Screenshot](/CultureLabs-eG/era-translations/wiki/images/about-what-is-era.png)
 
 The About ERA page describes the concept of ERA and all the partners who have been involved in the project.
 
