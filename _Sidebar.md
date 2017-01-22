@@ -4,7 +4,7 @@ Home
   * [Interview languages](Home#interview-languages)
   * [Translations](Home#translations)
 * [The structure \- or what needs to be translated](Home#the-structure---or-what-needs-to-be-translated)
-  * [The matrix of components and their translation state:](Home#the-matrix-of-components-and-their-translation-state)
+  * [The matrix of components and their translation state](Home#the-matrix-of-components-and-their-translation-state)
   * [Interface and ERA terms](Home#interface-and-era-terms)
   * [Biography](Home#biography)
   * [Quotes](Home#quotes)

@@ -1,26 +1,5 @@
 # Welcome to the era-translations wiki!
 
-## Table of Contents
-
-  * [Overview of ERA languages](#overview-of-era-languages)
-    * [Interview languages](#interview-languages)
-    * [Translations](#translations)
-  * [The structure \- or what needs to be translated](#the-structure---or-what-needs-to-be-translated)
-    * [The matrix of components and their translation state:](#the-matrix-of-components-and-their-translation-state)
-    * [Interface and ERA terms](#interface-and-era-terms)
-    * [Biography](#biography)
-    * [Quotes](#quotes)
-    * [Subtitles](#subtitles)
-    * [Transcription](#transcription)
-    * [Images](#images)
-    * [Countries](#countries)
-    * [Project Partners](#project-partners)
-    * [Resistance Movements](#resistance-movements)
-    * [About ERA](#about-era)
-    * [Participate](#participate)
-    * [Press, Imprint, Contact](#press-imprint-contact)
-
-
 ## Overview of ERA languages
 
 In the context of ERA translations we distinguish between ›interview languages‹ and ›translations‹.
@@ -168,4 +147,27 @@ Very short texts, see English translations as an example
 
 
 
+## Understanding the repository structure
 
+### Technical background
+* middleman
+* ruby
+* github
+
+### Types of source/translation files
+
+## How to get started
+
+### Github
+- check issues
+- pick one more
+- fork project
+### Tools
+- do not use a word processor
+- use an simple text editor or Github web interface
+- git client
+- git flow
+### Reviews
+- submit pull request
+- check if tests pass
+- discuss with others
