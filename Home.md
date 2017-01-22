@@ -63,20 +63,20 @@ Here you can find an example of the [English translation of the ERA interface](h
 
 ### Biography
 
-![Biography Screenshot](images/biography.png]
+![Biography Screenshot](../images/biography.png)
 
 The short biography of the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/shortbio.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/shortbio.yml) where the biographies of the German speaking people is already in place.
 
 ### Quotes
 
-![Quotes Screenshot](images/quotes.png]
+![Quotes Screenshot](../images/quotes.png)
 
 The list of quotes of each interviewed witness, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/quotes.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/quotes.yml) where the quotes of the German speaking people are already in place.
 
 
 ### Subtitles
 
-![Subtitles Screenshot](images/subtitles.png]
+![Subtitles Screenshot](../images/subtitles.png)
 
 Each interview consists of several clips and each of this clips has it’s own dedicated subtitles translation file.
 
@@ -88,7 +88,7 @@ See [Guidlines for subtitle translations](Guidelines#yaml-file-translations) for
 
 ### Transcription
 
-![Transcription Screenshot](images/transcription.png]
+![Transcription Screenshot](../images/transcription.png)
 
 The transcription will be automatically generated from the subtitle translations by simply concatenating the texts. In other words, there is nothing to actually translate.
 
@@ -96,7 +96,7 @@ The transcription will be automatically generated from the subtitle translations
 
 ### Images
 
-![Image gallery Screenshot](images/images.png]
+![Image gallery Screenshot](../images/images.png)
 
 The titles and description of the additional image material from the interviewed witnesses, for example the [English translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/en/images.yml) or the [German translation](https://github.com/CultureLabs-eG/era-translations/blob/master/locales/de/images.yml) where the titles and descriptions of the German speaking people are already in place.
 
@@ -119,14 +119,14 @@ The translations of the project partners are displayed on the [About ERA page](h
 
 ### Resistance Movements
 
-![Resistance Movements Screenshot](images/resistance-movements.png]
+![Resistance Movements Screenshot](../images/resistance-movements.png)
 
 A brief historical overview and description of the resistance movements in Austria, France, Germany, Italy, Poland and Slovenia, for instance the [English translation of the french resistance movement](https://github.com/CultureLabs-eG/era-translations/blob/master/pages/resistance/france.en.html.markdown.erb).
 
 
 ### About ERA
 
-![About ERA Screenshot](images/about-what-is-era.png]
+![About ERA Screenshot](../images/about-what-is-era.png)
 
 The About ERA page describes the concept of ERA and all the partners who have been involved in the project.
 
@@ -134,9 +134,9 @@ See English translation on [pages/about/what-is-era.en.html.markdown.erb](https:
 
 ### Participate
 
-![Participate Screenshot](images/participate.png]
+![Participate Screenshot](../images/participate.png)
 
-The call for participation page, see [pages/participate/index.en.html.markdown](https://github.com/CultureLabs-eG/era-translations/blob/master/pages/participate/index.en.html.markdown). 
+The call for participation page, see [pages/participate/index.en.html.markdown](https://github.com/CultureLabs-eG/era-translations/blob/master/pages/participate/index.en.html.markdown).
 
 ### Press, Imprint, Contact
 
