@@ -1,5 +1,24 @@
 # Welcome to the era-translations wiki!
 
+## Table of Contents
+
+  * [Overview of ERA languages](#overview-of-era-languages)
+    * [Interview languages](#interview-languages)
+    * [Translations](#translations)
+  * [The structure \- or what needs to be translated](#the-structure---or-what-needs-to-be-translated)
+    * [The matrix of components and their translation state:](#the-matrix-of-components-and-their-translation-state)
+    * [Interface and ERA terms](#interface-and-era-terms)
+    * [Biography](#biography)
+    * [Quotes](#quotes)
+    * [Subtitles](#subtitles)
+    * [Transcription](#transcription)
+    * [Images](#images)
+    * [Countries](#countries)
+    * [Project Partners](#project-partners)
+    * [Resistance Movements](#resistance-movements)
+    * [About ERA](#about-era)
+    * [Participate](#participate)
+    * [Press, Imprint, Contact](#press-imprint-contact)
 
 
 ## Overview of ERA languages
