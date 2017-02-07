@@ -16,3 +16,6 @@ In the GitHub Desktop app:
 
 [Watch a screencast for these steps on YouTube](http://youtu.be/GUUYIjQVRDo?hd=1)
 
+## What’s next?
+
+Once you have created a fresh branch, you can start [editing the translation files](How-to-edit-the-translation-files).
