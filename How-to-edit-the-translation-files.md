@@ -1,17 +1,9 @@
-## Steps
+Please follow the instructions on the [structure – or what needs to be translated](wiki#the-structure---or-what-needs-to-be-translated)
 
-- The actual translation work :)
-- Edit the files locally using Atom
+Please do not use a word processor (like Open Office or Word), use a simple text editor instead.
+This ensures that the translation files are still readable by a computer and can be released to the website.
 
-TODO
-
----
-
-## FAQ
-
-### Why can’t I use my standard word processor, like *Open Office* or *Word*?
-
-…TODO…
+We recommend using [Atom](https://atom.io/) which is free and gives you syntax highlighting for the formats in use (YAML and Markdown).
 
 ## What’s next?
 
