@@ -2,7 +2,7 @@
 
 ## Preparation
 
-- Register on https:// github.com
+- Register on https://github.com
 - Tell us your GitHub name
 - Download the [GitHub Desktop app](https://desktop.github.com)
 - Download the [Atom editor](https://atom.io)
