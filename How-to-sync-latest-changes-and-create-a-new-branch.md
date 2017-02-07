@@ -9,10 +9,10 @@ Then create a new branch. This will give you your own space to work in, separate
 
 In the GitHub Desktop app:
 
-- Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes)
+- Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes).
 - Switch to the `master` branch.
-- *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button
-- Create a *new branch* for the issue you are working on
+- *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button.
+- Create a *new branch* for the issue you are working on.
 
 [Watch a screencast for these steps on YouTube](http://youtu.be/GUUYIjQVRDo?hd=1)
 
