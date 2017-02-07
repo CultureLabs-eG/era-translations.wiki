@@ -7,6 +7,8 @@ Then create a new branch. This will give you your own space to work in, separate
 
 ## Step by step
 
+In the GitHub Desktop app:
+
 - Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes)
 - Switch to the `master` branch.
 - *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button
