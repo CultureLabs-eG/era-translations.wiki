@@ -1,4 +1,4 @@
-## About this guide:
+## About this guide
 
 The `master` branch is the place where all changes from all contributors are eventually merged together.
 Before starting to work on a new issue, sync the latest changes on the `master` branch to your machine.
