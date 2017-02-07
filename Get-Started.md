@@ -6,7 +6,7 @@
 - Tell us your GitHub name
 - Download the [GitHub Desktop app](https://desktop.github.com)
 - Download the [Atom editor](https://atom.io)
-- Clone the `era-translations` repository
+- [Clone the `era-translations` repository](How-to-clone-the-repository)
 
 ## Editing
 
