@@ -1,5 +1,14 @@
+## About this guide:
+
+The `master` branch is the place where all changes from all contributors are eventually merged together.
+Before starting to work on a new issue, sync the latest changes on the `master` branch to your machine.
+
+Then create a new branch. This will give you your own space to work in, separate from what anyone else is doing.
+
+## Steps
+
 - Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes)
-- Switch to the *default branch* (called `master`).
+- Switch to the `master` branch.
 - *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button
 - Create a *new branch* for the issue you are working on
 
