@@ -1,5 +1,23 @@
 # How to get started
 
+## Preparation
+
+- Register on https:// github.com
+- Tell us your GitHub name
+- Download the [GitHub Desktop app](https://desktop.github.com)
+- Download the [Atom editor](https://atom.io)
+- Clone the `era-translations` repository
+
+## Editing
+
+- Self-assign an issue
+- Start editing the files locally
+- Commit changes
+- Push changes
+- Make Pull Request
+
+---
+
 ## Github
 - check issues
 - pick one more
