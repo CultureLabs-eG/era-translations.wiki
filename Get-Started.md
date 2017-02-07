@@ -11,7 +11,7 @@
 ## Editing
 
 - Self-assign an issue
-- Start editing the files locally
+- Start editing the files locally using the Atom editor
 - Commit changes
 - Push changes
 - Make Pull Request
