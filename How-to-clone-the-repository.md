@@ -5,9 +5,7 @@
 - You will now see the overview page of the repository
 - Right-click on the project name and select `Open in Finder/Explorer` to see the project files
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/kRd61XEJflU" frameborder="0" allowfullscreen></iframe>
-
-[Watch on Youtube](https://www.youtube.com/watch?time_continue=30&v=kRd61XEJflU)
+[Watch these steps as a screencast on Youtube](https://www.youtube.com/watch?time_continue=30&v=kRd61XEJflU)
 
 ---
 
