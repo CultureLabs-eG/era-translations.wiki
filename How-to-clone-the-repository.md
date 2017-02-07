@@ -1,0 +1,8 @@
+- Navigate to the repository page: https://github.com/CultureLabs-eG/era-translations
+- Select `Clone or Download` and then `Open in Desktop`.
+- Optionally: Allow your browser to open the Desktop app.
+- Clone the repository
+- You will now see the overview page of the repository
+- Right-click on the project name and select `Open in Finder/Explorer` to see the project files
+
+
