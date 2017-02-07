@@ -3,7 +3,7 @@
 ## Preparation
 
 - Register on https://github.com
-- Tell us your GitHub name
+- Tell us your GitHub name, so that we can give you write permissions
 - Download the [GitHub Desktop app](https://desktop.github.com)
 - Download the [Atom editor](https://atom.io)
 - [Clone the `era-translations` repository](How-to-clone-the-repository)
