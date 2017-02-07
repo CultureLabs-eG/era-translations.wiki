@@ -16,6 +16,8 @@ On the [issues page](https://github.com/CultureLabs-eG/era-translations/issues):
 
 In the GitHub Desktop app:
 
+[Screencast for this step](http://youtu.be/GUUYIjQVRDo?hd=1)
+
 - Ensure that you have no pending changes locally.
 - Switch to the *default branch* (called `master`).
 - *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button
