@@ -6,3 +6,4 @@
 - Right-click on the project name and select `Open in Finder/Explorer` to see the project files
 
 
+Now you are set up to [start the editing workflow](Get-Started#editing).
