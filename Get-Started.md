@@ -10,26 +10,39 @@
 
 ## Editing
 
-- Self-assign an issue
-- Start editing the files locally using the Atom editor
-- Commit changes
-- Push changes
-- Make Pull Request
+On the [issues page](https://github.com/CultureLabs-eG/era-translations/issues):
+
+- Self-assign an issue that you want to work on
+
+In the GitHub Desktop app:
+
+- Ensure that you have no pending changes locally.
+- Switch to the *default branch* (called `master`).
+- *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button
+- Create a *new branch* for the issue you are working on
+
+In Atom:
+
+- The actual translation work :)
+- Edit the files locally
+
+In the GitHub Desktop app:
+
+- *Commit* your changes
+- Send a *Pull Request*
+
+On the GitHub Pull Request page
+
+- Discuss changes with others
+- Once changes are final: *Merge*
+
+Start over the editing flow with the next issue :)
 
 ---
 
-## Github
-- check issues
-- pick one more
-- fork project
+## FAQ
 
-## Tools
-- do not use a word processor
-- use an simple text editor or Github web interface
-- git client
-- git flow
+Why can’t I use my standard word processor, like *Open Office* or *Word*?
 
-## Reviews
-- submit pull request
-- check if tests pass
-- discuss with others
+…
+
