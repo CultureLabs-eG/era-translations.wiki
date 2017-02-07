@@ -5,7 +5,7 @@ Before starting to work on a new issue, sync the latest changes on the `master` 
 
 Then create a new branch. This will give you your own space to work in, separate from what anyone else is doing.
 
-## Steps
+## Step by step
 
 - Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes)
 - Switch to the `master` branch.
