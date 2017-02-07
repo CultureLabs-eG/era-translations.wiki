@@ -1,3 +1,5 @@
+## Step by Step
+
 - Navigate to the repository page: https://github.com/CultureLabs-eG/era-translations
 - Select **Clone or Download** and then **Open in Desktop**.
 - If asked: Allow your browser to open the Desktop app.
@@ -7,7 +9,6 @@
 
 [Watch these steps as a screencast on Youtube](https://www.youtube.com/watch?time_continue=30&v=kRd61XEJflU)
 
----
+## What’s next?
 
 After you have cloned the repository, you are set up to [start the editing workflow](Get-Started#editing).
-
