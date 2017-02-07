@@ -3,4 +3,6 @@
 - Download and install the [GitHub Desktop app](https://desktop.github.com/)
 - Download and install the [Atom editor](https://atom.io/)
 
+---
+
 You can now proceed with [*cloning* the `era-translations` repository to your computer](How-to-clone-the-repository).
