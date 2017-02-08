@@ -11,4 +11,4 @@
 
 ## What’s next?
 
-After you have cloned the repository, you are set up to [start the editing workflow](Get-Started#editing).
+After you have cloned the repository, you are set up to [start the editing workflow](Get-Started#editing-workflow).
