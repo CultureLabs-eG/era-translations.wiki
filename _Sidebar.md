@@ -27,5 +27,4 @@ Translation Guidelines
 ----------------------
 
 * [YAML file translations](Guidelines#yaml-file-translations)
-* [Subtitle translations](Guidelines#subtitle-translations)
 * [Markdown Page translations](Guidelines#markdown-page-translations)
