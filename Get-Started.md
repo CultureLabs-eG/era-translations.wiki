@@ -9,7 +9,9 @@
 
 On the [issues page](https://github.com/CultureLabs-eG/era-translations/issues):
 
-- Self-assign an issue that you want to work on
+Select an issue that you want to work on and assign yourself:
+
+![Self Assign Issue Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/self-assign-issue.png)
 
 In the GitHub Desktop app:
 
