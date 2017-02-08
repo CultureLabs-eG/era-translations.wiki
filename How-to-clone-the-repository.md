@@ -14,7 +14,7 @@ If asked: Allow your browser to open the GitHub Desktop app.
 
 **Clone** the repository
 
-![Clone Repository Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone/3-clone.png)
+![Clone Repository Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone-project/3-clone.png)
 
 You will now see the overview page of the repository
 
