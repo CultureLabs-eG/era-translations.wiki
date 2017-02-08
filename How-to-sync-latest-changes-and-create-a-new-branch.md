@@ -9,10 +9,12 @@ Then create a new branch. This will give you your own space to work in, separate
 
 In the GitHub Desktop app:
 
-- Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes).
-- Switch to the `master` branch.
-- *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button.
-- Create a *new branch* for the issue you are working on.
+1. Ensure that you have no pending changes locally (otherwise they might conflict with other people’s changes).
+2. Switch to the `master` branch.
+3. *Sync* with the latest online changes on the `master` branch by clicking the `Sync` button.
+4. Create a *new branch* for the issue you are working on.
+
+![Sync and Create Branch Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/sync-and-create-branch.png)
 
 [Watch a screencast for these steps on YouTube](http://youtu.be/GUUYIjQVRDo?hd=1)
 
