@@ -6,11 +6,11 @@ Navigate to the repository page: https://github.com/CultureLabs-eG/era-translati
 
 Select **Clone or Download** and then **Open in Desktop**.
 
-![Open in Desktop Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone/1-select-open-in-desktop.png)
+![Open in Desktop Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone-project/1-select-open-in-desktop.png)
 
 If asked: Allow your browser to open the GitHub Desktop app.
 
-![Browser Permissions Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone/2-allow-browser-to-open-app.png)
+![Browser Permissions Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone-project/2-allow-browser-to-open-app.png)
 
 **Clone** the repository
 
@@ -18,11 +18,11 @@ If asked: Allow your browser to open the GitHub Desktop app.
 
 You will now see the overview page of the repository
 
-![Repository Overview Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone/4-repo-overview.png)
+![Repository Overview Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone-project/4-repo-overview.png)
 
 Right-click on the project name and select **Open in Atom** to open the Atom editor with the project files.
 
-![Open in Atom Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone/5-open-in-atom.png)
+![Open in Atom Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/clone-project/5-open-in-atom.png)
 
 ## What’s next?
 
