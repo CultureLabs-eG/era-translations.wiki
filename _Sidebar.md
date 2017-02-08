@@ -20,9 +20,8 @@ Home
 
 How to get started
 ------------------
-  * [Why Github?](Get-Started#github)
-  * [Tools you need](Get-Started#tools)
-  * [How reviews work](Get-Started#reviews)
+  * [Preparation](Get-Started#preparation)
+  * [Editing workflow](Get-Started#editing-workflow)
 
 Translation Guidelines
 ----------------------
