@@ -27,7 +27,7 @@ In the GitHub Desktop app:
 
 On the GitHub Pull Request page
 
-- Discuss changes with others
-- Once changes are final: *Merge*
+- Discuss changes with others (ask for feedback, confirm you're done, ask for changes to be merged to the main branch)
+- You have delivered your translation! An admin will *Merge* it and make sure it's in the archive.
 
-Start over the editing flow with the next issue :)
+… and now continue/pick another story to tell: start the editing flow other with the next issue :)
