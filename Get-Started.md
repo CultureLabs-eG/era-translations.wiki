@@ -29,7 +29,11 @@ You’ll only have to do this once.
 Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository)
 
 
-# Git Terminology
+# Translation Workflow
+
+![Self Assign Issue Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/git-flow.png)
+
+## Git Terminology
 
 | Git term  | what it means in the ERA context |
 | ------------- | ------------- |
@@ -39,8 +43,6 @@ Tutorial: [How to initially download the content from GitHub.com](How-to-clone-t
 | Pull Request  | Start the proof-reading and discussion on GitHub.com  |
 | Sync  | Upload and Download latest changes to GitHub.com  |
 | Merge | The final step of merging your changes into the archive |
-
-# Translation Workflow
 
 ## Find something to work on
 
