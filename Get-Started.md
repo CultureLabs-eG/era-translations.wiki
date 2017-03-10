@@ -7,7 +7,7 @@
 - Sign up for a free GitHub account
 - Communicate your Github username to us, so that we can add you as a contributor.
 
-![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/images/create-github-account.png)
+![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/images/howto/create-github-account.png)
 
 ## Tools you need: 2. A Git client on your Desktop
 
@@ -54,9 +54,9 @@ Assign yourself, so that everyone knows that you are taking care of this transla
 
 ![Self Assign Issue Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/self-assign-issue.png)
 
-In the GitHub Desktop app:
-
 ## Prepare a working copy:
+
+In the GitHub Desktop app:
 
 1. Switch to the master branch and click the Sync button to download the latest translations.
 2. Create a new working copy and give it an arbitrary name:
