@@ -39,7 +39,7 @@
 First we have to add the era-translations project to your local git.
 You’ll only have to do this once.
 
-Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository.md)
+Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository)
 
 # Translation Workflow
 
