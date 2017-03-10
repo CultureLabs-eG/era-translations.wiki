@@ -7,7 +7,7 @@
 - Sign up for a free GitHub account
 - Communicate your Github username to us, so that we can add you as a contributor.
 
-![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/create-github-account.png)
+![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/images/create-github-account.png)
 
 ## Tools you need: 2. A Git client on your Desktop
 
