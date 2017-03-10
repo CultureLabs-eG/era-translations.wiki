@@ -21,7 +21,7 @@ Home
 How to get started
 ------------------
   * [Preparation](Get-Started#preparation)
-  * [Editing workflow](Get-Started#editing-workflow)
+  * [Translation workflow](Get-Started#translation-workflow)
 
 Translation Guidelines
 ----------------------

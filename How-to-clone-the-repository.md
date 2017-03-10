@@ -28,4 +28,4 @@ Right-click on the project name and select **Open in Atom** to open the Atom edi
 
 ## What’s next?
 
-After you have cloned the repository, you are set up to [start the editing workflow](Get-Started#editing-workflow).
+After you have cloned the repository, you are set up to [start the editing workflow](Get-Started#translation-workflow).
