@@ -21,17 +21,8 @@
 
 - Atom is a good text editor that plays well with the GitHub desktop app. [Download Atom](https://atom.io) (it’s free)
 
-# Translation Workflow
 
-- [Install the required tools](How-to-install-the-required-tools)
-
-- [Clone the `era-translations` repository](How-to-clone-the-repository)
-
-## Editing workflow
-
-On the [issues page](https://github.com/CultureLabs-eG/era-translations/issues):
-
-## Terminology
+# Git Terminology
 
 | Git term  | what it means in the ERA context |
 | ------------- | ------------- |
@@ -42,12 +33,22 @@ On the [issues page](https://github.com/CultureLabs-eG/era-translations/issues):
 | Sync  | Upload and Download latest changes to GitHub.com  |
 | Merge | The final step of merging your changes into the archive |
 
-# Getting started
 
-Find some content that you are interested to translate or correct. 
+# Setup your local git
+
+First we have to add the era-translations project to your local git.
+You’ll only have to do this once.
+
+Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository.md)
+
+# Translation Workflow
+
+## Find something to work on
+
+Find some content that you are interested in translating or correcting.
 You can learn more about the [structure of the translation files](https://github.com/CultureLabs-eG/era-translations/wiki#the-structure---or-what-needs-to-be-translated).
 
-Find the corresponding issue on the [Issues page](https://github.com/CultureLabs-eG/era-translations/issues) 
+Find the corresponding issue on the [Issues page](https://github.com/CultureLabs-eG/era-translations/issues)
 There you’ll find more context like a link to the clips on YouTube, original language transcript and English transcript.
 
 Assign yourself, so that everyone knows that you are taking care of this translation task.
