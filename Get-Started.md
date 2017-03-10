@@ -61,6 +61,8 @@ In the GitHub Desktop app:
 1. Switch to the master branch and click the Sync button to download the latest translations.
 2. Create a new working copy and give it an arbitrary name:
 
+![Creating a new working copy](/CultureLabs-eG/era-translations/wiki/images/create-branch.png)
+
 Tutorial: [How to download the latest changes and create a new working copy](How-to-sync-latest-changes-and-create-a-new-branch)
 
 ## Happy translating!
