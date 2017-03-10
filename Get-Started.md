@@ -21,8 +21,19 @@
 
 - Atom is a good text editor that plays well with the GitHub desktop app. [Download Atom](https://atom.io) (it’s free)
 
+# Setup your local git
 
-# Git Terminology
+First we have to add the era-translations project to your local git.
+You’ll only have to do this once.
+
+Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository)
+
+
+# Translation Workflow
+
+![Self Assign Issue Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/git-flow.png)
+
+## Git Terminology
 
 | Git term  | what it means in the ERA context |
 | ------------- | ------------- |
@@ -32,16 +43,6 @@
 | Pull Request  | Start the proof-reading and discussion on GitHub.com  |
 | Sync  | Upload and Download latest changes to GitHub.com  |
 | Merge | The final step of merging your changes into the archive |
-
-
-# Setup your local git
-
-First we have to add the era-translations project to your local git.
-You’ll only have to do this once.
-
-Tutorial: [How to initially download the content from GitHub.com](How-to-clone-the-repository)
-
-# Translation Workflow
 
 ## Find something to work on
 
