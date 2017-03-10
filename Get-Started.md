@@ -1,6 +1,6 @@
-# Editing tools
+# Tools you need
 
-## Tools you need: 1. The project website on GitHub
+## 1. The project website on GitHub
 
 [github.com/CultureLabs-eG/era-translations](https://github.com/CultureLabs-eG/era-translations)
 
@@ -9,12 +9,12 @@
 
 ![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/images/howto/create-github-account.png)
 
-## Tools you need: 2. A Git client on your Desktop
+## 2. A Git client on your Desktop
 
 - Know git already? You can use any git client.
 - New to git? GitHub offers a [simple and free desktop app](https://desktop.github.com).
 
-## Tools you need: 3. A text editor
+## 3. A text editor
 
 - Do not use a word processor (like Open Office or Word)
 - Any simple text editor is enough
