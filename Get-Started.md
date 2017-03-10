@@ -2,26 +2,24 @@
 
 ## Tools you need: 1. The project website on GitHub
 
-- [github.com/CultureLabs-eG/era-translations](https://github.com/CultureLabs-eG/era-translations)
-- Sign up for a free account
+[github.com/CultureLabs-eG/era-translations](https://github.com/CultureLabs-eG/era-translations)
+
+- Sign up for a free GitHub account
 - Communicate your Github username to us, so that we can add you as a contributor.
 
-![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/create-github-account.png)
+![Create a GitHub account](/CultureLabs-eG/era-translations/wiki/images/howto/create-github-account.png)
 
-## Tools you need: 2. A Git client
+## Tools you need: 2. A Git client on your Desktop
 
 - Know git already? You can use any git client.
-
-- New to git? GitHub offers a simple and free desktop app
-- Free download at https://desktop.github.com
+- New to git? GitHub offers a [simple and free desktop app](https://desktop.github.com).
 
 ## Tools you need: 3. A text editor
 
 - Do not use a word processor (like Open Office or Word)
 - Any simple text editor is enough
 
-- Atom is a good text editor that plays well with the GitHub desktop app
-- Free download at [https://atom.io](atom.io)
+- Atom is a good text editor that plays well with the GitHub desktop app. [Download Atom](https://atom.io) (it’s free)
 
 # Translation Workflow
 
@@ -56,9 +54,9 @@ Assign yourself, so that everyone knows that you are taking care of this transla
 
 ![Self Assign Issue Screenshot](/CultureLabs-eG/era-translations/wiki/images/howto/self-assign-issue.png)
 
-In the GitHub Desktop app:
-
 ## Prepare a working copy:
+
+In the GitHub Desktop app:
 
 1. Switch to the master branch and click the Sync button to download the latest translations.
 2. Create a new working copy and give it an arbitrary name:
