@@ -38,7 +38,7 @@ Tutorial: [How to initially download the content from GitHub.com](How-to-clone-t
 | Git term  | what it means in the ERA context |
 | ------------- | ------------- |
 | Clone  | Initial download from GitHub.com  |
-| Pull  | Download from GitHub.com  |
+| Branch  | A working copy of all translations for your task  |
 | Commit  | Store your edit edits locally  |
 | Pull Request  | Start the proof-reading and discussion on GitHub.com  |
 | Sync  | Upload and Download latest changes to GitHub.com  |
