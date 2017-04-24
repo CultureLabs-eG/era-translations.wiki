@@ -37,14 +37,14 @@ So far the list of translations consists of:
 
 ### The matrix of components and their translation state:
 
-          | Interface & ERA terms | Biography | Quotes | Subtitles | Transcription | Images | Countries | Project Partners | Resistance Movements | About ERA | Participate | Press | Imprint | Contact
---------- | --------------------- | --------- | ------ | --------- | ------------- | ------ | --------- | ---------------- | -------------------- | --------- | ----------- | ----- | ------- | -------
-English   | ✅ | ✅| ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅
-French    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
-German    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
-Italian   | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
-Polish    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
-Slovenian | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
+|          | Interface & ERA terms | Biography | Quotes | Subtitles | Transcription | Images | Countries | Project Partners | Resistance Movements | About ERA | Participate | Press | Imprint | Contact
+|--------- | --------------------- | --------- | ------ | --------- | ------------- | ------ | --------- | ---------------- | -------------------- | --------- | ----------- | ----- | ------- | -------
+|English   | ✅ | ✅| ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅
+|French    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
+|German    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
+|Italian   | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
+|Polish    | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
+|Slovenian | no | partially | partially | no | partially | partially | ✅ | no | no | no | no | no | no | no
 
 ✅ means that the translation is complete - but still might be improvable
 
